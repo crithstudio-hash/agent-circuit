@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-circuit"
+version = "0.2.0"
+description = "When tools fail, your agent degrades gracefully instead of looping."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Andre Kostynowicz" }
+]
+keywords = ["agents", "llm", "circuit-breaker", "resilience", "tool-calls", "retry", "cost"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/andrekost/agent-circuit"
+Repository = "https://github.com/andrekost/agent-circuit"
+Issues = "https://github.com/andrekost/agent-circuit/issues"
+
+[project.optional-dependencies]
+mcp = ["fastmcp>=2.0"]
+openai = ["openai-agents>=0.1"]
+langchain = ["langchain>=1.0"]
+crewai = ["crewai>=0.80"]
+dev = ["pytest>=8.2", "pytest-asyncio>=1.0"]
+
+[project.scripts]
+agent-circuit = "agent_circuit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
