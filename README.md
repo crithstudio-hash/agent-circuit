@@ -1,5 +1,11 @@
 # agent-circuit
 
+[![PyPI](https://img.shields.io/pypi/v/agent-circuit)](https://pypi.org/project/agent-circuit/)
+[![Python](https://img.shields.io/pypi/pyversions/agent-circuit)](https://pypi.org/project/agent-circuit/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-59%20passing-brightgreen)]()
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-orange)]()
+
 **When tools fail, your agent degrades gracefully instead of looping.**
 
 Stop agent tool loops, enforce cost caps, and degrade gracefully. One decorator. Zero dependencies. Works with Claude Code, MCP, OpenAI Agents SDK, LangChain, and CrewAI.
@@ -225,6 +231,19 @@ agent-circuit install-hook  Install Claude Code hooks
 agent-circuit status        Show circuit breaker state
 agent-circuit help          Show help
 ```
+
+## Part of the Agent Toolkit
+
+agent-circuit is part of a suite of zero-dependency Python tools for the AI agent era:
+
+| Tool | What it does |
+|------|-------------|
+| **[ghostlines](https://github.com/crithstudio-hash/ghostlines)** | Find code your team merged but never understood |
+| **[agent-guard](https://github.com/crithstudio-hash/agent-guard)** | Block prompt injection and path traversal at the tool boundary |
+| **[agent-bill](https://github.com/crithstudio-hash/agent-bill)** | Track LLM costs with itemized receipts |
+| **[crowdllm](https://github.com/crithstudio-hash/crowdllm)** | Multi-model voting for better answers |
+| **[vcr-llm](https://github.com/crithstudio-hash/vcr-llm)** | Record and replay LLM conversations for testing |
+| **[singleflight-agents](https://github.com/crithstudio-hash/singleflight-agents)** | Deduplicate parallel agent tool calls |
 
 ## License
 
